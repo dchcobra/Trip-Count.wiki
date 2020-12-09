@@ -5,35 +5,35 @@ Aquí podrás encontrar todos los wireframes que muestran a grandes rasgos el di
 ## Landing page:
 La langind page es la primera página que verá el usuario al entrar en la página, aquella que aparecerá al escribir el dominio del sitio.
 
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/LandingPage.png)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/LandingPage.png "Diseño pagina landing page")
 
 
 
 ***
 ## Login:
 Los usuarios deberán estar registrados para poder utilizar el sitio, por tanto será necesario iniciar sesión en el sitio.
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Login.png)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Login.png "Diseño pagina inicio de sesión")
 
 ***
 ## Registro:
 En el caso de que el usuario no esté registrado en el sistema, podrá hacerlo cómodamente siendo redirigido desde la landing page, o la página de Login.
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Register.png)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Register.png "Diseño pagina registro")
 
 
 ***
 ## Home:
 La página de home, o página principal será aquella dónde el usuario pasará más tiempo de forma general, dónde podrá acceder a la mayoría de opciones y aquella que primero verá una vez haya iniciado sesión desde la landing page.
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Home.png)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Home.png "Diseño pagina Home")
 
 ***
 ## Añadir viaje:
 Lo más importante para una página de viajes, consiste en su capacidad para poder añadir nuevos viajes. Aquí se puede observar nuestro diseño para la página dedicada a crear nuevos viajes.
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/AfegirViatje.png)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/AfegirViatje.png "Diseño pagina añadir viaje")
 
 ***
 ## Invitaciones:
 Un viaje sólo puede terminar resultando aburrido, es por este motivo que nuestra página también permite añadir nuevos usuarios a nuestros viajes. Aquí se puede observar el diseño de la página para invitar dichos nuevos usuarios.
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Invitacions.png)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Invitacions.png "Diseño pagina invitaciones")
 
 ***
 ## Paleta de colores:
@@ -49,6 +49,6 @@ Aquí se pueden observar los colores utilizados mayoritariamente en la página w
 |#FF9000|255,144,0|34º,100%,100%|34º,100%,50%|
 |#1D1D1E|29,29,30|240º,3%,12%|240º,2%,12%|
 
-![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/ColorPalette.jpg)
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/ColorPalette.jpg "Paleta de colores")
 
 https://coolors.co/11d0d0-ffeb3b-ff5c5c-4caf50-ffffff-eff3f6-ff9000-1d1d1e
