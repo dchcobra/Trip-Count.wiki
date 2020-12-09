@@ -10,7 +10,7 @@ La langind page es la primera página que verá el usuario al entrar en la pági
 ***
 ## Login:
 Los usuarios deberán estar registrados para poder utilizar el sitio, por tanto será necesario iniciar sesión en el sitio.
-![Alt text](/../production/wireframe/AfegirViatje.png?raw=true "Optional Title")
+![Alt text](/../production/wireframe/Login.png?raw=true "Optional Title")
 
 ***
 ## Registro:
