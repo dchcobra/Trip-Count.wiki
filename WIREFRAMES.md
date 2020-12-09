@@ -4,6 +4,7 @@ Aquí podrás encontrar todos los wireframes que muestran a grandes rasgos el di
 
 ## Landing page:
 La langind page es la primera página que verá el usuario al entrar en la página, aquella que aparecerá al escribir el dominio del sitio.
+
 ![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/LandingPage.png)
 
 
