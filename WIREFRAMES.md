@@ -3,7 +3,7 @@
 Aquí podrás encontrar todos los wireframes que muestran a grandes rasgos el diseño utilizado cómo guía en nuestra página web:
 
 ## Landing page:
-La langind page es la primera página que verá el usuario al entrar en la página, aquella que aparecerá al escribir el dominio del sitio.
+La landing page es la primera página que verá el usuario al entrar en la página, aquella que aparecerá al escribir el dominio del sitio.
 
 ![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/LandingPage.png "Diseño pagina landing page")
 
