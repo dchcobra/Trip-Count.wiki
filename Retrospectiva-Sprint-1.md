@@ -1,6 +1,6 @@
 ## Adrian
 ##### Que problemas hemos tenido:
-- El equipo ha tenido problemas con el PHP seleccion de niveles.
+- El equipo ha tenido problemas con el PHP.
 - La estimación de las tareas.
 
 ##### Que hemos echo bien:
