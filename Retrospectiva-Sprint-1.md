@@ -1,26 +1,29 @@
 ## Adrian
 ##### Que problemas hemos tenido:
-- El equipo ha tenido problemas con el PHP.
+- Mala comunicación entre los miembros del equipo (no exagerado, pequeñas cosas).
 - La estimación de las tareas.
 
-##### Que hemos echo bien:
+##### Que hemos hecho bien:
  - Presentar el proyecto con el maximo de spects y la mejor calidad posible.
 
 ##### Que queremos mejorar:
-- La optimització.
+- La optimitzación.
 - Optimitzación de las horas de las Specificaciones.
 
 ## Castilla
 ##### Que problemas hemos tenido:
+- Mala estimacion de las horas.
 
-##### Que hemos echo bien:
+##### Que hemos hecho bien:
+- Buena comunicación entre los miembros del equipo en general.
+- Hemos estructurado bien el proyecto desde el principio.
 
 ##### Que queremos mejorar:
-
+- La presentación del código, distribuirlo en los distintos ficheros.
 
 ## Jesus
 ##### Que problemas hemos tenido:
 
-##### Que hemos echo bien:
+##### Que hemos hecho bien:
 
 ##### Que queremos mejorar:
