@@ -36,6 +36,11 @@ Un viaje sólo puede terminar resultando aburrido, es por este motivo que nuestr
 ![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/Invitacions.png "Diseño pagina invitaciones")
 
 ***
+## Diseño de las tablas:
+![Alt text](https://github.com/dchcobra/Trip-Count/blob/production/wireframe/diseñoTablas.png "Diseño pagina invitaciones")
+
+
+
 ## Paleta de colores:
 Aquí se pueden observar los colores utilizados mayoritariamente en la página web.
 |  HEX  |   RGB   |   HSV   |   HSL   |
