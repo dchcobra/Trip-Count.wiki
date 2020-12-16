@@ -8,7 +8,7 @@
 
 ##### Que queremos mejorar:
 - La optimitzación.
-- Optimitzación de las horas de las Specificaciones.
+- Optimitzación de las horas de las especificaciones.
 
 ## Castilla
 ##### Que problemas hemos tenido:
