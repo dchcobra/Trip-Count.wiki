@@ -1,6 +1,6 @@
 ## Adrian
 ##### Que problemas hemos tenido:
-- Mala comunicación entre los miembros del equipo (no exagerado, pequeñas cosas).
+- Mala comunicación entre los miembros del equipo (no exagerado, pequeñas cosas) y JS insert en la tabla .
 - La estimación de las tareas.
 
 ##### Que hemos hecho bien:
@@ -23,7 +23,11 @@
 
 ## Jesus
 ##### Que problemas hemos tenido:
+- Problemas con la estimacion estimacion de las horas y insertar en la tabla.
 
 ##### Que hemos hecho bien:
+- Buena comunicación entre los miembros del equipo en general.
+- Hemos estructurado bien el proyecto y estructuracion.
 
 ##### Que queremos mejorar:
+- La presentación del código, distribuirlo en los distintos ficheros.
