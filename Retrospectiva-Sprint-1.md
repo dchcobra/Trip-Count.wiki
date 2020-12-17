@@ -27,7 +27,6 @@
 
 ##### Que hemos hecho bien:
 - Buena comunicación entre los miembros del equipo en general.
-- Hemos estructurado bien el proyecto y estructuracion.
-
+- Hemos estructurado bien el proyecto.
 ##### Que queremos mejorar:
 - La presentación del código, distribuirlo en los distintos ficheros.
